@@ -464,3 +464,9 @@ footer a:hover{border-bottom-color:var(--ink)}
 .anvil-page .phil-hero{border-bottom:none;padding-bottom:1.25rem}
 .anvil-page .stack{padding-top:0}
 .anvil-page .stack .anvil-limit{margin-top:1.5rem}
+
+/* Project logos (added 2026-12-03) */
+.proof-card{grid-template-columns:54px 1fr;column-gap:1rem}
+.proof-card>*:not(.proof-logo){grid-column:2}
+.proof-logo{grid-row:1/6;width:54px;height:54px;border-radius:12px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+.door-logo{width:30px;height:30px;border-radius:8px;object-fit:contain;vertical-align:-9px;margin-right:.55rem;background:#fff;border:1px solid var(--line)}
