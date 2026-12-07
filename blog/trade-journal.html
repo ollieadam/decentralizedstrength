@@ -18,6 +18,19 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=6">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
 <link rel="stylesheet" href="/site.css">
+<style>
+.entry-card{border:1px solid rgba(128,128,128,.35);border-radius:10px;padding:14px 18px;margin:0 0 14px;background:rgba(128,128,128,.05)}
+.entry-card summary{cursor:pointer;font-size:1.1em;font-weight:600;list-style:none}
+.entry-card summary::-webkit-details-marker{display:none}
+.entry-card summary::after{content:"+";float:right;opacity:.55}
+.entry-card[open] summary::after{content:"\2013"}
+.entry-card summary:hover{opacity:.85}
+.door{display:block;border:1px solid rgba(128,128,128,.35);border-radius:10px;padding:16px 18px;margin:0 0 14px;text-decoration:none;color:inherit;background:rgba(128,128,128,.05)}
+.door:hover{opacity:.88}
+.door h2{margin:0 0 6px}
+.door p{margin:0}
+.tsub{margin:0 0 20px}
+</style>
 </head>
 <body>
 
@@ -28,9 +41,7 @@
     </a>
     <nav class="nav-links" aria-label="Primary">
       <a href="/#journal">Blogs</a>
-      <a href="/blog/trade-journal.html">Trades</a>
-      <a href="/charts.html">Charts</a>
-      <a href="/research.html">Research</a>
+      <a href="/trading.html">Trading</a>
     </nav>
   </div>
 </header>
@@ -45,8 +56,10 @@
 
   <p>Newest entries on top.</p>
 
+  <p class="tsub">Trading: <strong>Trades</strong> · <a href="/charts.html">Charts</a> · <a href="/research.html">Research</a></p>
   <h2>Trades</h2>
-  <h2>Dec 5, 2026 — Bought back 88% of the coins</h2>
+  <details class="entry-card" open>
+    <summary>Dec 5, 2026 — Bought back 88% of the coins</summary>
   <p>Dec 4 I sold everything at the crash close. Dec 5 I bought back 88% of the coins at basically my sell price and kept the rest in cash. 78% of the account is in the position, 22% in cash. This time the exit is written first.</p>
   <p>Open plan, resting on Kraken:</p>
   <ul>
@@ -54,8 +67,9 @@
     <li>The cash has a bid at $0.000002794 — the green line on my chart.</li>
     <li>The trailing stop is armed — price crossed $0.0000034734 on Dec 6, and it sells the other half 10% off the high if the recovery blows off and fades.</li>
   </ul>
-
-  <h2>Dec 5, 2026 — Trade Journal Memo: PEPE</h2>
+  </details>
+  <details class="entry-card">
+    <summary>Dec 5, 2026 — Trade Journal Memo: PEPE</summary>
   <p>The trade: long PEPE. 78% of the account is in it, average $0.000002807. The other 22% sits in cash.</p>
   <p>Why this trade:</p>
   <ul>
@@ -88,8 +102,9 @@
     <li>Execution grade:</li>
   </ul>
   <p>That&rsquo;s the trade. Written down, in public, before the next move — so the next move gets judged against this, not against how I feel that day.</p>
-
-  <h2>Dec 5, 2026 — Memo: The power of three — tested, and dropped</h2>
+  </details>
+  <details class="entry-card">
+    <summary>Dec 5, 2026 — Memo: The power of three — tested, and dropped</summary>
   <p>Something I&rsquo;ve used in my head for a long time. It comes from training.</p>
   <p>The effects of a workout take about three days to work themselves through. Do the right program and you come back at a higher high. Do the wrong stuff and you come back at a lower low. Three weeks on a program and you can see real progress. Three months and it&rsquo;s a habit.</p>
   <p>That part is real. I live it.</p>
@@ -107,37 +122,47 @@
   <p>So I dropped the rule. The count works in the gym because the body is a system I know. In markets, on the days that matter most, it wasn&rsquo;t there.</p>
   <p>Two new stories started this week — the quantum encryption fear on Dec 2, and OpenAI missing revenue on Dec 4. No clock on them. I&rsquo;ll read them as they come.</p>
   <p>Count it. Test it. Keep what holds, drop what doesn&rsquo;t. The dropping is the method working, not failing.</p>
-
-  <h2>Dec 4, 2026 — Sold all PEPE at market. Down 17.5%.</h2>
+  </details>
+  <details class="entry-card">
+    <summary>Dec 4, 2026 — Sold all PEPE at market. Down 17.5%.</summary>
   <p>PEPE closed 14% below my trendline and I sold everything at the crash close. The thesis hadn&rsquo;t changed. The exit wasn&rsquo;t written down, so the tape wrote it. The mistake this journal exists to prevent.</p>
-
-  <h2>Dec 3, 2026 — Sold SPX6900. Down 15.1%.</h2>
+  </details>
+  <details class="entry-card">
+    <summary>Dec 3, 2026 — Sold SPX6900. Down 15.1%.</summary>
   <p>Cut on purpose during the panic. One position, not five stories. This loss was the plan working.</p>
-
-  <h2>Dec 3, 2026 — Bought more PEPE at $0.000003186</h2>
+  </details>
+  <details class="entry-card">
+    <summary>Dec 3, 2026 — Bought more PEPE at $0.000003186</summary>
   <p>Into the capitulation — the biggest realized-loss day in Bitcoin&rsquo;s history. Bought the tape I want to buy.</p>
-
-  <h2>Nov 25, 2026 — Bought SPX6900</h2>
+  </details>
+  <details class="entry-card">
+    <summary>Nov 25, 2026 — Bought SPX6900</summary>
   <p>A side position. A second narrative — exactly what my concentration rule warns against.</p>
-
-  <h2>Nov 24, 2026 — Bought more PEPE at $0.00000332</h2>
+  </details>
+  <details class="entry-card">
+    <summary>Nov 24, 2026 — Bought more PEPE at $0.00000332</summary>
   <p>Built the position back up, lower than the first build.</p>
-
-  <h2>Nov 23, 2026 — Bought PEPE back at $0.00000344</h2>
+  </details>
+  <details class="entry-card">
+    <summary>Nov 23, 2026 — Bought PEPE back at $0.00000344</summary>
   <p>About 20% below where I&rsquo;d sold it on Nov 13. The exit was wrong; the re-entry price said so.</p>
-
-  <h2>Nov 13, 2026 — Sold the rest at about $0.000004254</h2>
+  </details>
+  <details class="entry-card">
+    <summary>Nov 13, 2026 — Sold the rest at about $0.000004254</summary>
   <p>Full exit, at market, after four days of sliding. Part of that position had come in from cold storage with no cost basis recorded. First full exit made under stress.</p>
-
-  <h2>Nov 9, 2026 — Sold 75% of the PEPE at about $0.000005067. Up 5.3%.</h2>
+  </details>
+  <details class="entry-card">
+    <summary>Nov 9, 2026 — Sold 75% of the PEPE at about $0.000005067. Up 5.3%.</summary>
   <p>Sold into strength, in part, at a profit. Still the only sell I&rsquo;ve made the way I now say sells should be made.</p>
-
-  <h2>Nov 7, 2026 — Bought PEPE at $0.000004812</h2>
+  </details>
+  <details class="entry-card">
+    <summary>Nov 7, 2026 — Bought PEPE at $0.000004812</summary>
   <p>First position. The one trade I actually believe in: pure meme, no founder, no unlocks, supply fully out.</p>
-
-  <h2>Nov 7, 2026 — Sold TURBO, HYPE, and VVV</h2>
+  </details>
+  <details class="entry-card">
+    <summary>Nov 7, 2026 — Sold TURBO, HYPE, and VVV</summary>
   <p>Coins transferred in and sold the same day. Housekeeping, not thesis trades. The proceeds funded the first PEPE buy.</p>
-
+  </details>
   <h2>Coinbase business</h2>
   <p>Connected Nov 9, 2026. No trades. Balance zero. It gets its first entry the day that changes.</p>
 
